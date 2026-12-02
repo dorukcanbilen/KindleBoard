@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "cards": [
     {
       "id": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
@@ -19,8 +19,8 @@
       ],
       "revision": 1,
       "createdAt": "2026-12-02T16:35:31.955Z",
-      "updatedAt": "2026-12-02T16:35:31.955Z",
-      "archived": false,
+      "updatedAt": "2026-12-02T16:35:36.499Z",
+      "archived": true,
       "versions": [
         {
           "title": "Temporary deployment verification",
@@ -109,6 +109,10 @@
   "recentOperations": [
     {
       "id": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
+      "cardId": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea"
+    },
+    {
+      "id": "bd6ec70e-6b3f-4b8d-b3e5-90c2a6e18d63",
       "cardId": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea"
     }
   ]
