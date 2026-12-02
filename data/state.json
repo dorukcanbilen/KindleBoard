@@ -1,6 +1,52 @@
 {
   "schemaVersion": 1,
-  "revision": 0,
-  "cards": [],
-  "responses": []
+  "revision": 1,
+  "cards": [
+    {
+      "id": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
+      "title": "Temporary deployment verification",
+      "body": "Automated test data; removed when verification finishes.",
+      "type": "yes-no",
+      "options": [
+        {
+          "id": "yes",
+          "label": "Yes"
+        },
+        {
+          "id": "no",
+          "label": "No"
+        }
+      ],
+      "revision": 1,
+      "createdAt": "2026-12-02T16:35:31.955Z",
+      "updatedAt": "2026-12-02T16:35:31.955Z",
+      "archived": false,
+      "versions": [
+        {
+          "title": "Temporary deployment verification",
+          "body": "Automated test data; removed when verification finishes.",
+          "type": "yes-no",
+          "options": [
+            {
+              "id": "yes",
+              "label": "Yes"
+            },
+            {
+              "id": "no",
+              "label": "No"
+            }
+          ],
+          "revision": 1,
+          "publishedAt": "2026-12-02T16:35:31.955Z"
+        }
+      ]
+    }
+  ],
+  "responses": [],
+  "recentOperations": [
+    {
+      "id": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
+      "cardId": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea"
+    }
+  ]
 }
