@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <title>KindleBoard | Author</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./admin.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div><p class="eyebrow" data-environment>KINDLEBOARD / LOCAL PROTOTYPE</p><h1>Author board</h1></div>
+    <a class="button" href="./client.html" target="_blank" rel="noopener">Open client screen</a>
+  </header>
+  <div class="status-bar"><span id="connection" role="status">Connecting...</span><span>Auto updates every 5 seconds</span></div>
+  <main class="admin-layout">
+    <section class="panel composer" aria-labelledby="composer-title">
+      <p class="eyebrow">PUBLISH</p>
+      <h2 id="composer-title">Create a card</h2>
+      <p class="muted" id="edit-note">Published cards appear on connected client screens.</p>
+      <form id="card-form">
+        <label for="title">Title</label>
+        <input id="title" name="title" required maxlength="140" placeholder="What would you like to ask?">
+        <label for="body">Text <span class="muted">(optional)</span></label>
+        <textarea id="body" name="body" rows="4" maxlength="10000" placeholder="Add context or an information piece"></textarea>
+        <label for="type">Card type</label>
+        <select id="type" name="type">
+          <option value="yes-no">Yes / No</option>
+          <option value="single">Single choice</option>
+          <option value="multiple">Multiple choice</option>
+          <option value="info">Information only</option>
+        </select>
+        <div id="options-field" hidden>
+          <label for="options">Options <span class="muted">(one per line, 2-12)</span></label>
+          <textarea id="options" name="options" rows="4" placeholder="First option&#10;Second option"></textarea>
+        </div>
+        <p id="form-message" role="status"></p>
+        <div class="actions">
+          <button type="submit" class="primary" id="publish">Publish card</button>
+          <button type="button" id="cancel-edit" hidden>Cancel edit</button>
+        </div>
+      </form>
+      <p class="footnote" data-storage-note>Drafts stay in this browser. Published data and answers are stored on this Mac, not GitHub.</p>
+    </section>
+    <section class="panel" aria-labelledby="cards-title">
+      <div class="section-header"><div><p class="eyebrow">LIVE CONTENT</p><h2 id="cards-title">Published cards</h2></div><span id="card-count" class="badge">0</span></div>
+      <div id="published-cards" class="stack"></div>
+    </section>
+    <section class="panel responses-panel" aria-labelledby="responses-title">
+      <div class="section-header"><div><p class="eyebrow">LIVE RESPONSES</p><h2 id="responses-title">Answers &amp; edit history</h2></div><span id="response-count" class="badge">0</span></div>
+      <div id="responses" class="stack"></div>
+    </section>
+  </main>
+  <footer data-storage-note>Four-tone browser proof of concept. Keep this server local; it has no login.</footer>
+</body>
+</html>

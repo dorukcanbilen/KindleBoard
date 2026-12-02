@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <title>KindleBoard | Client</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./client.js"></script>
+</head>
+<body class="client-page">
+  <main class="device-shell">
+    <header class="device-header">
+      <div><p class="eyebrow">KINDLEBOARD</p><h1>Your board</h1></div>
+      <button id="refresh" type="button" aria-label="Refresh questions">Refresh</button>
+    </header>
+    <div class="client-status"><span id="connection" role="status">Connecting...</span><span>5-second sync</span></div>
+    <nav class="tabs" aria-label="Card filters">
+      <button id="inbox-tab" type="button" aria-pressed="true">Inbox <span id="inbox-count">0</span></button>
+      <button id="answered-tab" type="button" aria-pressed="false">Answered <span id="answered-count">0</span></button>
+    </nav>
+    <p id="client-message" class="client-message" role="status"></p>
+    <div id="conflict-resolution" class="client-message" hidden></div>
+    <button id="new-cards" type="button" class="new-cards" hidden>New cards available</button>
+    <section id="feed" class="feed" aria-label="Question cards"></section>
+    <footer class="device-footer"><span id="device-id"></span><a href="./admin.html" target="_blank" rel="noopener">Author board</a></footer>
+  </main>
+</body>
+</html>
