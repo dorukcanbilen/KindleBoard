@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "cards": [
     {
       "id": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
@@ -42,7 +42,39 @@
       ]
     }
   ],
-  "responses": [],
+  "responses": [
+    {
+      "id": "818f2621-ab90-4d3b-975a-b2a9f7ec4d6d",
+      "deviceId": "deployment-verification",
+      "cardId": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
+      "cardRevision": 1,
+      "selectedOptionIds": [
+        "yes"
+      ],
+      "previousEventId": null,
+      "clientCreatedAt": "2026-12-02T16:35:33.386Z",
+      "receivedAt": "2026-12-02T16:35:33.386Z",
+      "sequence": 1,
+      "kind": "submitted",
+      "question": {
+        "title": "Temporary deployment verification",
+        "body": "Automated test data; removed when verification finishes.",
+        "type": "yes-no",
+        "options": [
+          {
+            "id": "yes",
+            "label": "Yes"
+          },
+          {
+            "id": "no",
+            "label": "No"
+          }
+        ],
+        "revision": 1,
+        "publishedAt": "2026-12-02T16:35:31.955Z"
+      }
+    }
+  ],
   "recentOperations": [
     {
       "id": "7cf6a4c1-7d1d-46c9-a1ae-cf81ee4a62ea",
