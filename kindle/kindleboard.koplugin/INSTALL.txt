@@ -1,0 +1,69 @@
+KindleBoard KOReader plugin 0.1.0 - first device-test build
+Target: KOReader v2026.07.1 on a jailbroken Kindle
+
+INSTALL
+1. Exit KOReader.
+2. Extract the ZIP. Copy the kindleboard.koplugin folder into the Kindle's
+   koreader/plugins/ folder. Do not copy just the ZIP.
+3. Check that koreader/plugins/kindleboard.koplugin/main.lua exists.
+4. Safely eject the Kindle, then launch/restart KOReader through your normal
+   jailbreak launcher. A full Kindle restart is not normally necessary.
+5. In KOReader, open Tools / More tools / KindleBoard / Open board.
+   If missing, check KOReader's plugin manager and enable KindleBoard.
+6. Connect Wi-Fi when prompted. Public questions can be read without a token.
+   If no questions exist, publish one using the author page below, then choose
+   Sync now. Open Connection diagnostics to inspect the result.
+
+WEBSITES
+Author: https://dorukcanbilen.github.io/KindleBoard/admin.html
+Client: https://dorukcanbilen.github.io/KindleBoard/client.html
+
+ANSWER SYNC
+Create a fine-grained GitHub token restricted to dorukcanbilen/KindleBoard.
+Give it Contents: Read and write permission and an expiry.
+Set it in KindleBoard / Set GitHub token. The input is masked.
+
+Alternatively, use your computer to create koreader/settings/kindleboard-token.txt
+containing only the token, then restart KOReader. Do NOT put this file in the
+plugin folder, ZIP, GitHub repository, or chat.
+
+The token is stored UNENCRYPTED on the Kindle. Anyone with device/storage access
+may read it; chmod is best-effort on Kindle USB storage. Revoke it if exposed.
+To forget it, save an empty token in the setup screen.
+
+USE
+Open a card to read its full, scrollable text. Choose Answer question, tap
+options, then Submit answer. Use Show answered cards to edit answers or inspect
+timestamped history. The initial board uses KOReader's paginated native list,
+not the browser's vertically scrolling card layout.
+
+Choices and queued answers are saved locally before being reported as saved.
+Keep pending answers safe: do not delete browser/device settings or reinstall
+over settings. This plugin's local data is koreader/settings/kindleboard-state.json.
+Local state and tokens are outside the plugin folder so normal plugin upgrades
+do not replace them. Back up the data before any manual reset.
+
+While the board is open and Wi-Fi connected, authenticated sync runs every
+5 seconds; public automatic reads run every 3 minutes to respect API quotas.
+Sync now can check immediately. Auto-refresh pauses while choosing/editing,
+stops when you exit the board, and is suspended with the device.
+Use settings to turn automatic refreshing off.
+
+All published questions and uploaded answers/history are PUBLIC on GitHub.
+Action timestamps use the Kindle's clock; set its time correctly.
+HTTPS requires CA and hostname verification. Never disable TLS verification.
+
+LIMITATIONS
+This is the first device-test package, not hardware-certified.
+Automatic waking from sleep is NOT enabled: suspend/resume and screen retention
+must be verified on your actual Kindle first. Nothing changes powerd/RTC alarms,
+frontlight settings, firmware, or jailbreak configuration.
+Network operations use short timeouts but can briefly block the interface.
+The low-volume shared GitHub data file has an 850 KB limit.
+Offline cached reading and queued answers work, but GitHub sync requires Wi-Fi.
+
+IF IT DOES NOT LOAD
+Exit KOReader and remove only koreader/plugins/kindleboard.koplugin to disable
+this plugin, then launch KOReader again. Do not remove the settings files if
+answers are pending. KOReader's crash.log may help diagnose a load failure;
+never share token files or sensitive log contents.

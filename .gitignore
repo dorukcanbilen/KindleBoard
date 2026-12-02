@@ -8,3 +8,7 @@ test-results/
 .env.*
 !.env.example
 *.local.json
+kindleboard-state.json
+kindleboard-state.json.tmp
+kindleboard-token.txt
+kindleboard-token.txt.tmp

@@ -6,6 +6,7 @@ on:
     paths:
       - public/**
       - lib/**
+      - kindle/**
       - scripts/**
       - tests/**
       - server.js
@@ -34,6 +35,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - run: npm ci
       - run: npm run check
       - run: npm test
       - run: npm run build

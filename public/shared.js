@@ -119,6 +119,9 @@ function setupGitHubConnection() {
       href: `https://github.com/settings/personal-access-tokens/new?name=KindleBoard&target_name=${encodeURIComponent(githubConfig.owner)}`,
       target: '_blank', rel: 'noopener noreferrer',
     }, 'Create a fine-grained token on GitHub'),
+    element('p', {}, element('a', {
+      href: './kindleboard-koplugin-v0.1.0.zip', download: '',
+    }, 'Download the KOReader plugin (first device-test build)')),
     form, connection,
   );
   panel.open = true;
