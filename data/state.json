@@ -1,7 +1,52 @@
 {
   "schemaVersion": 1,
-  "revision": 5,
-  "cards": [],
+  "revision": 6,
+  "cards": [
+    {
+      "id": "a0a33acf-8c7c-4c3a-8334-29c9c5c0e580",
+      "title": "hello world",
+      "body": "is this a question?",
+      "type": "yes-no",
+      "options": [
+        {
+          "id": "yes",
+          "label": "Yes"
+        },
+        {
+          "id": "no",
+          "label": "No"
+        }
+      ],
+      "revision": 1,
+      "createdAt": "2026-12-02T18:07:00.379Z",
+      "updatedAt": "2026-12-02T18:07:00.379Z",
+      "archived": false,
+      "versions": [
+        {
+          "title": "hello world",
+          "body": "is this a question?",
+          "type": "yes-no",
+          "options": [
+            {
+              "id": "yes",
+              "label": "Yes"
+            },
+            {
+              "id": "no",
+              "label": "No"
+            }
+          ],
+          "revision": 1,
+          "publishedAt": "2026-12-02T18:07:00.379Z"
+        }
+      ]
+    }
+  ],
   "responses": [],
-  "recentOperations": []
+  "recentOperations": [
+    {
+      "id": "a0a33acf-8c7c-4c3a-8334-29c9c5c0e580",
+      "cardId": "a0a33acf-8c7c-4c3a-8334-29c9c5c0e580"
+    }
+  ]
 }
